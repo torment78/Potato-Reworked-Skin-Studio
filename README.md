@@ -1,3 +1,5 @@
+![Potato Reworked Skin Studio for VoiceMeeter by ElkaSoft](images/skin-studio-header.jpg)
+
 # Potato Reworked Skin Studio
 
 **ElkaSoft · Public R12 · Windows x64 · Preview 4**
@@ -58,6 +60,10 @@ The two pictures show alternative palettes. Each skin uses one palette for both 
 - [Route an app and adjust the mixer layout](GUIDE.md#audio-map-and-layout)
 - [Connect an Android or P4 remote over Wi-Fi](GUIDE.md#wi-fi-remotes)
 - [Troubleshoot the editor, launcher or remote](GUIDE.md#troubleshooting) · [Report a problem](https://github.com/torment78/Potato-Reworked-Skin-Studio/issues/new)
+
+## Share the project
+
+[Community image · 1280 × 640 · 233 KB](images/skin-studio-community.jpg) · [Wide banner · 2172 × 724 · 395 KB](images/skin-studio-header.jpg)
 
 ## Verify your download
 
