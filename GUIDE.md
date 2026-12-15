@@ -1,0 +1,126 @@
+# Using Potato Reworked Skin Studio
+
+[Overview and compatibility](README.md#compatibility) · [Download Public R12](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/download/v0.7.0-preview.4-r12/Potato-Reworked-0.7.0-preview.4-public-r12-Setup.exe) · [Troubleshooting](#troubleshooting)
+
+## Install and choose a launcher
+
+1. Install VoiceMeeter on Windows x64 and confirm that the normal mixer can play audio. Save your mixer configuration. Close VoiceMeeter and the editor, including any editor minimized to the system tray.
+2. Download the **Setup.exe** from [the R12 release](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/tag/v0.7.0-preview.4-r12). Check the [signature and checksum](README.md#verify-your-download). Run Setup.
+3. Select **RT + Reworked theming and layout editor** for the skin editor, or **RT only (native mixer appearance)** for the audio tools alone. Finish Setup. It leaves launching the mixer to you.
+4. Search the Start menu for the shortcut you want. Run one mixer at a time. The add-on uses your real mixer devices and settings, so changes to EQ, gain and routing affect live audio.
+
+| Shortcut | When to use it |
+| --- | --- |
+| **VoiceMeeter Reworked** | Start Potato with RT, your selected skin and layout. A skin is optional. |
+| **Potato Skin Editor** | Create, open and save a skin. Available with Reworked. |
+| **VoiceMeeter RT Launcher** | Start RT with the original appearance, even if a skin is saved. |
+| **VoiceMeeter Potato RT**, **VoiceMeeter Banana RT**, **VoiceMeeter Standard RT** | Select a specific installed edition. [Feature support varies by edition.](README.md#compatibility) |
+| **Original VB-Audio shortcut** | Start the unmodified mixer without the add-on. |
+
+On a fresh installation, the default folder is `%LOCALAPPDATA%\Programs\ElkaSoft\VoiceMeeter RT`. Upgrades reuse the previous installation folder and Start menu group, which may still have the older Skin Studio name.
+
+## Make your first skin
+
+Start **VoiceMeeter Reworked**. Keep the full mixer visible for a few seconds so that Reworked can prepare clean artwork from your local Potato installation. Then open **Potato Skin Editor**.
+
+If the preview asks for artwork, choose **Prepare mixer artwork** and follow the prompt. If you already have a complete set, use **Locate artwork…** and select your local `Originals-3.1.3.0` folder. That folder name is shared by the supported Potato versions.
+
+1. Select **New stock skin** to start fresh, or **Open skin…** to import an existing `.potatoskin.json` project.
+2. Under **Mixer parts → Background**, choose a color or an image. The color sits behind the image. With a fully opaque image, remove the image to see the plain color.
+3. Scroll over the mixer to zoom, drag with the middle or right mouse button to pan, and choose **Fit** to return to the full preview. Click a control in the preview or choose its section on the left.
+4. Choose **Save as…** to keep a named project. **Save** updates the project and prepares the selected skin for the next Reworked launch. **Use this skin** saves the selection and applies it through Reworked. If prompted to restart, wait for a break in playback or recording.
+5. To return to a saved design, choose **Open skin…** and **Use this skin**. To keep the design but run without it, close the mixer and use **VoiceMeeter Potato RT**.
+
+### Give one fader its own head
+
+[![Strip fader options, individual channel buttons and example normal and positive gain previews](images/fader-heads.png)](images/fader-heads.png)
+
+Click the fader head and open **PNG / shape**. Select **All** for the group or choose one target, for example **IN2**. Select a shape or import a transparent PNG. **Use group head** removes an individual override.
+
+| Head | PNG size |
+| --- | --- |
+| Hardware and virtual strips | 48 × 48 pixels |
+| Master buses | 40 × 40 pixels |
+
+Use **Save head template…** and **Save rail guide…** for alignment. For a theme-colored head, use white for highlights, black for the inside and transparency around the outside. For a full-color icon, select **Keep PNG colors**. Adjust **Gain text Y (px)** to keep the number clear of the artwork.
+
+Under **Colors and rail**, choose shared normal and positive outlines and fills, the gain text and the names along the rails. For repeated controls such as Mute, select **All** or a specific channel where offered. Set the active and inactive colors separately.
+
+### Meters and recorder
+
+Open **VU meters and limiters**, choose **Strips**, **Virtual** or **Buses**, then select **VU** or **Limiter**. VU options include **Squares** or **Solid**, a stock dark track or **Image + outlines**, and the border color. With the image track, try **Bright** outlines on a dark image or **Dark** outlines on a light image.
+
+Under **Recorder**, use **Tape display** for the file and time display, **Playback display** for the progress bar and destination, and **Transport** for controls. These color settings affect the display. They do not start playback or recording.
+
+## EQ colors and presets
+
+### Match the EQ to a skin
+
+1. In the editor, choose **Mixer parts → EQ colors…**.
+2. Pick **Original** for the classic EQ, **Mixer** to follow the background and button colors, or **Custom** to set individual colors. **Copy mixer colors** is a starting point for a custom palette.
+3. Switch between **Panel**, **Controls** and **Graph**. Try contrasting the **RTA bars** with the **Total EQ curve**. **Reset group** restores the current group’s original colors.
+4. Check **Strip · 2 ch** and **Bus · 8 ch**. Both use the same palette. Select **Apply to skin**, then **Save** or **Use this skin**.
+
+[![Custom EQ graph colors with separate swatches for the spectrum, grid and curves](images/eq-strip.png)](images/eq-strip.png)
+
+The editor shows a sample spectrum so you can work in silence. To read real audio, open the EQ in the running mixer. **RT only** always uses the original EQ palette.
+
+### Adjust audio in the mixer
+
+Right-click **EQ** on a Potato hardware input or bus. Check the name at the top before editing. Choose **All** or a channel, then select an A/B bank and a band. Drag a point or use **Frequency**, **Gain** and **Q**. The **Scale** menu changes the display range without changing the gain.
+
+The moving bars show the post-EQ frequency spectrum. The curve shows the EQ response. A post-fader VU meter measures the combined signal at a different point, so its peak can differ from an individual frequency bar.
+
+[![Mixer palette on an eight-channel bus with all 15 band controls](images/eq-bus.png)](images/eq-bus.png)
+
+Each supported strip or bus has **five preset slots**. Use **Presets → Save current** to save a starting point. Select a spare slot before **Load file…** because loading a valid TXT or XML file stores it there and applies it immediately. **Use preset** recalls a slot for the selected channel or channels in the current bank. **Export file…** writes the selected slot to disk.
+
+Single-channel presets can apply across channels. A multichannel file must match the target’s channel count. Unused bands are turned off. Keep an **Elka RT 15-band XML** export to retain the extended settings. The stock six-band VoiceMeeter importer cannot reproduce all 15 bands.
+
+## Audio Map and layout
+
+Click **Windows Audio Map** next to VBAN. Select an application, device, strip or bus to trace its connections. Drag an editable cable to another compatible destination, or right-click an application to return it to the Windows default. Fixed driver connections are read-only. Use **Undo** to reverse an edit and **Fit** to see the graph again.
+
+For example, to change where a browser enters the mixer, drag the browser cable to the desired playback device. To change where that strip is heard, edit the strip’s connection to an output bus. These are separate choices.
+
+In **VoiceMeeter Reworked**, press **Ctrl + Shift + L** or hold **Ctrl** and right-click the mixer header. Enable layout preview, choose visible inputs, fold the input or bus section, or change the mixer size from **70% to 100%**. **Restore full layout** keeps the selected percentage. Choose **100%** separately for the original size. If you move the mixer to a display with a different scaling setting, re-enable layout preview if needed.
+
+## Wi-Fi remotes
+
+Use an RT-compatible Android or P4 remote on the same local network. The Windows installer does not install a phone app or board firmware.
+
+1. Start Potato through **VoiceMeeter Reworked** or **VoiceMeeter Potato RT**. Enable VBAN in the mixer and connect the remote to the PC using your normal VoiceMeeter VBAN settings.
+2. Keep the configured native VBAN port for that connection. The add-on uses a separate **UDP 6983** channel for compatible remote features. Use the PC’s local network address. USB is unnecessary.
+3. Play audio through a known strip. A compatible remote can show **POST** meters that follow its fader. Open the EQ page for the same target to check the moving spectrum and bands 7–15.
+4. If two remotes want different spectra, select the same target and channel on both, or close the first remote’s analyzer. The remote spectrum stream follows one selection at a time.
+
+On Potato **3.1.3.2–3.1.3.4**, updated clients can receive cassette position and duration directly in native VBAN RT packet 0. On **3.1.3.0–3.1.3.1**, the client must support the **RTREC** timing fallback. Native timing alone does not establish that the add-on spectrum is connected.
+
+## Updates and rollback
+
+**Before changing versions**, save a named copy of the skin outside the installation folder, export important EQ presets, and save your VoiceMeeter settings. Keep those copies until you have checked the new setup.
+
+| What changes | What to expect |
+| --- | --- |
+| Switching R12 between RT only and RT + Reworked | Close the mixer and editor and run Setup again. RT only removes the editor and theming components. Saved skins, artwork, EQ preferences and layout settings are preserved for later use. |
+| Moving back from Potato 3.1.3.4 to another supported Potato build | Keep R12 installed. Close the mixer before switching versions and use the R12 launcher again. Native cassette timing disappears below 3.1.3.2. |
+| Moving back from Reworked R12 to R11 | R11 lacks the EQ palette controls. Older editors may ignore or drop unfamiliar properties when saving. Work on a copy. |
+| Moving back to R10 or earlier | Support for Potato 3.1.3.4 arrived in R11. An older launcher may refuse the installed mixer, and newer projects may use features the old editor cannot display. |
+| Returning to stock VoiceMeeter | Exit the add-on mixer and start the original VoiceMeeter shortcut. Original mixer settings may still reflect audio edits you made. The extra EQ bands, routing window and Reworked layout require the add-on. |
+
+To remove the add-on, close the mixer and editor and uninstall **VoiceMeeter RT - Potato Reworked** from Windows Installed apps. The separate VB-Audio installation remains available.
+
+## Troubleshooting
+
+| Symptom | First check |
+| --- | --- |
+| Original EQ or original Audio Map opens | Close any running mixer. Start **VoiceMeeter Potato RT** or **VoiceMeeter Reworked** and verify the exact mixer version. |
+| No editor shortcut | Rerun Setup and select **RT + Reworked**. If the editor was minimized, click its icon in the Windows notification area. |
+| Preview is blank | Let Reworked prepare the local artwork, or use **Locate artwork…** with an existing complete originals folder. |
+| Preview looks right but the mixer keeps the original colors | Choose **Apply to skin** for EQ changes, then **Use this skin**. Check that the running launcher is **VoiceMeeter Reworked** from the same R12 installation. |
+| Incompatible mixer message | Check the [version table](README.md#compatibility). A new mixer build can require a matching add-on update even if its version number looks similar. Use the normal shortcut in the meantime. |
+| The remote shows a timer but no RTA | Check the RT launcher, remote support, UDP 6983 on the local network, the selected target and whether another remote is using a different analyzer selection. |
+
+[Open an issue](https://github.com/torment78/Potato-Reworked-Skin-Studio/issues/new) with your exact mixer edition and version, R12 mode, Windows display scaling, mixer size, steps and what happened. For remote problems include the app or firmware version. Crop screenshots to the relevant area and hide any personal names, paths or network details.
+
+[Back to the download page](README.md)
