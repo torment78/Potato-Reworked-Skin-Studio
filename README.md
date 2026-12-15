@@ -10,6 +10,8 @@ Open a 15-band EQ from a strip or bus, trace an app through the Audio Map, and s
 
 *An example skin in the Public R12 editor. Click any screenshot to see it at full size.*
 
+> Special thanks to **[MKX (@emkaix)](https://github.com/emkaix)** for [VoiceMeeter Chroma](https://github.com/emkaix/voicemeeter-chroma). Seeing how he brought custom themes to VoiceMeeter sparked the idea for Potato Reworked Skin Studio. His work was instrumental in getting this project started.
+
 ## First launch
 
 1. **Install VoiceMeeter first.** For the full experience, use [VoiceMeeter Potato x64 from VB-Audio](https://vb-audio.com/Voicemeeter/potato.htm) and check the [supported versions](#compatibility). Save your mixer settings and close the mixer and editor before running Setup.
