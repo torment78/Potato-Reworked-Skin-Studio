@@ -1,11 +1,11 @@
 # Using Potato Reworked Skin Studio
 
-[Overview and compatibility](README.md#compatibility) · [Download Public R12](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/download/v0.7.0-preview.4-r12/Potato-Reworked-0.7.0-preview.4-public-r12-Setup.exe) · [Troubleshooting](#troubleshooting)
+[Overview and compatibility](README.md#compatibility) · [Download Public R13](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/download/v0.7.0-preview.4-r13/Potato-Reworked-0.7.0-preview.4-public-r13-Setup.exe) · [Troubleshooting](#troubleshooting)
 
 ## Install and choose a launcher
 
 1. Install VoiceMeeter on Windows x64 and confirm that the normal mixer can play audio. Save your mixer configuration. Close VoiceMeeter and the editor, including any editor minimized to the system tray.
-2. Download the **Setup.exe** from [the R12 release](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/tag/v0.7.0-preview.4-r12). Check the [signature and checksum](README.md#verify-your-download). Run Setup.
+2. Download the **Setup.exe** from [the R13 release](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/tag/v0.7.0-preview.4-r13). Check the [signature and checksum](README.md#verify-your-download). Run Setup.
 3. Select **RT + Reworked theming and layout editor** for the skin editor, or **RT only (native mixer appearance)** for the audio tools alone. Finish Setup. It leaves launching the mixer to you.
 4. Search the Start menu for the shortcut you want. Run one mixer at a time. The add-on uses your real mixer devices and settings, so changes to EQ, gain and routing affect live audio.
 
@@ -51,6 +51,18 @@ Under **Colors and rail**, choose shared normal and positive outlines and fills,
 Open **VU meters and limiters**, choose **Strips**, **Virtual** or **Buses**, then select **VU** or **Limiter**. VU options include **Squares** or **Solid**, a stock dark track or **Image + outlines**, and the border color. With the image track, try **Bright** outlines on a dark image or **Dark** outlines on a light image.
 
 Under **Recorder**, use **Tape display** for the file and time display, **Playback display** for the progress bar and destination, and **Transport** for controls. These color settings affect the display. They do not start playback or recording.
+
+## FX Host chains
+
+Choose **RT + Reworked** for Potato. FX Host Reworked is a separate app. Run it with the Potato profile under the same Windows user and elevation as the mixer. You can design buttons while it is closed.
+
+1. In **Potato Skin Editor**, choose **Mixer parts → Special button → Place FX Host Chain**. Click anywhere in the preview. Pick **Strip → AUX**, for example, and type **Music FX**. A blank caption uses the target name.
+2. Drag the center to move the button. Drag its edges or corners to resize. Set the face, outline and caption colors. Try **Duplicate**, then select **Bus → A1** on the copy. The first button still opens AUX. Use **Undo** to reverse a change.
+3. For optional live lists, choose **Mixer parts → FX Host chains → Show live FX Host chains**. Standalone buttons work with this option off.
+4. **Save** and choose **Use this skin**. A button opens or focuses its assigned chain, including empty chains. FX Host also opens directly linked sidechain partners.
+5. On a live list, click a **VST name** to open that instance alone. Click the **FX Host** heading to see the whole chain. Hover for connection details. Right-click the list to use the original controls temporarily.
+
+If the host disconnects, the original controls return and standalone buttons dim. They reconnect automatically. If a list works but plug-in clicks do nothing, use a newer FX Host Reworked build with **openEditor** support. Failed or missing plug-ins cannot open. Keep a backup before downgrading. R12 and earlier lack these controls and can drop the new settings if you resave a project.
 
 ## EQ colors and presets
 
@@ -102,8 +114,8 @@ On Potato **3.1.3.2–3.1.3.4**, updated clients can receive cassette position a
 
 | What changes | What to expect |
 | --- | --- |
-| Switching R12 between RT only and RT + Reworked | Close the mixer and editor and run Setup again. RT only removes the editor and theming components. Saved skins, artwork, EQ preferences and layout settings are preserved for later use. |
-| Moving back from Potato 3.1.3.4 to another supported Potato build | Keep R12 installed. Close the mixer before switching versions and use the R12 launcher again. Native cassette timing disappears below 3.1.3.2. |
+| Switching R13 between RT only and RT + Reworked | Close the mixer and editor and run Setup again. RT only removes the editor and theming components. Saved skins, artwork, EQ preferences and layout settings are preserved for later use. |
+| Moving back from Potato 3.1.3.4 to another supported Potato build | Keep R13 installed. Close the mixer before switching versions and use the R13 launcher again. Native cassette timing disappears below 3.1.3.2. |
 | Moving back from Reworked R12 to R11 | R11 lacks the EQ palette controls. Older editors may ignore or drop unfamiliar properties when saving. Work on a copy. |
 | Moving back to R10 or earlier | Support for Potato 3.1.3.4 arrived in R11. An older launcher may refuse the installed mixer, and newer projects may use features the old editor cannot display. |
 | Returning to stock VoiceMeeter | Exit the add-on mixer and start the original VoiceMeeter shortcut. Original mixer settings may still reflect audio edits you made. The extra EQ bands, routing window and Reworked layout require the add-on. |
@@ -117,10 +129,10 @@ To remove the add-on, close the mixer and editor and uninstall **VoiceMeeter RT 
 | Original EQ or original Audio Map opens | Close any running mixer. Start **VoiceMeeter Potato RT** or **VoiceMeeter Reworked** and verify the exact mixer version. |
 | No editor shortcut | Rerun Setup and select **RT + Reworked**. If the editor was minimized, click its icon in the Windows notification area. |
 | Preview is blank | Let Reworked prepare the local artwork, or use **Locate artwork…** with an existing complete originals folder. |
-| Preview looks right but the mixer keeps the original colors | Choose **Apply to skin** for EQ changes, then **Use this skin**. Check that the running launcher is **VoiceMeeter Reworked** from the same R12 installation. |
+| Preview looks right but the mixer keeps the original colors | Choose **Apply to skin** for EQ changes, then **Use this skin**. Check that the running launcher is **VoiceMeeter Reworked** from the same R13 installation. |
 | Incompatible mixer message | Check the [version table](README.md#compatibility). A new mixer build can require a matching add-on update even if its version number looks similar. Use the normal shortcut in the meantime. |
 | The remote shows a timer but no RTA | Check the RT launcher, remote support, UDP 6983 on the local network, the selected target and whether another remote is using a different analyzer selection. |
 
-[Open an issue](https://github.com/torment78/Potato-Reworked-Skin-Studio/issues/new) with your exact mixer edition and version, R12 mode, Windows display scaling, mixer size, steps and what happened. For remote problems include the app or firmware version. Crop screenshots to the relevant area and hide any personal names, paths or network details.
+[Open an issue](https://github.com/torment78/Potato-Reworked-Skin-Studio/issues/new) with your exact mixer edition and version, R13 mode, Windows display scaling, mixer size, steps and what happened. For remote problems include the app or firmware version. Crop screenshots to the relevant area and hide any personal names, paths or network details.
 
 [Back to the download page](README.md)
