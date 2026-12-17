@@ -1,11 +1,11 @@
 # Using Potato Reworked Skin Studio
 
-[Overview and compatibility](README.md#compatibility) · [Download Public R15](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/download/v0.7.0-preview.4-r15/Potato-Reworked-0.7.0-preview.4-public-r15-Setup.exe) · [Troubleshooting](#troubleshooting)
+[Overview and compatibility](README.md#compatibility) · [Download Public R20](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/download/v0.7.0-preview.4-r20/Potato-Reworked-0.7.0-preview.4-public-r20-Setup.exe) · [Troubleshooting](#troubleshooting)
 
 ## Install and choose a launcher
 
 1. Install VoiceMeeter on Windows x64 and confirm that the normal mixer can play audio. Save your mixer configuration. Close VoiceMeeter and the editor, including any editor minimized to the system tray.
-2. Download the **Setup.exe** from [the R15 release](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/tag/v0.7.0-preview.4-r15). Check the [signature and checksum](README.md#verify-your-download). Run Setup.
+2. Download the **Setup.exe** from [the R20 release](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/tag/v0.7.0-preview.4-r20). Check the [signature and checksum](README.md#verify-your-download). Run Setup.
 3. Select **Potato and Banana RT + Reworked with the shared editor** for the skin editor, or **RT only (native mixer appearance)** for the audio tools alone. Finish Setup. It leaves launching the mixer to you.
 4. Search the Start menu for the shortcut you want. Run one mixer at a time. The add-on uses your real mixer devices and settings, so changes to EQ, gain and routing affect live audio.
 
@@ -21,12 +21,23 @@ On a fresh installation, the default folder is `%LOCALAPPDATA%\Programs\ElkaSoft
 
 ## Banana skins
 
-1. Close other mixer editions. Start **VoiceMeeter Banana Reworked** and show the full mixer at 100%.
-2. Open **VoiceMeeter Reworked Editor → Banana**. Choose **From Banana** to refresh the preview. It captures your actual mixer labels, fader positions and meter levels. This reference image stays on your PC and is excluded from saved skins.
-3. Choose **Whole mixer** for shared colors or select a strip or bus to edit it separately. **Image…** adds a background. Choosing a new background color for the whole mixer removes the image.
-4. Choose **Save as** to keep a Banana project, then **Use skin** to apply it. To start with the original appearance, close Banana and use **VoiceMeeter Banana RT**.
+1. Start **VoiceMeeter Banana Reworked** at 100% with both banks visible. Open **VoiceMeeter Reworked Editor → Banana**. **From Banana** refreshes the local preview. It can include labels, fader positions and meter levels. That image stays on your PC.
+2. Use **Mixer colors** for a shared palette or individual sections. For PNG heads, open the strip or bus fader and choose All or a single channel. You can also edit names, buttons, meters and rotaries.
+3. Use **Save as** to keep a project and **Use this skin** to apply it to a running Banana Reworked session. Popups keep their original appearance. The 15-band EQ is available on buses. Banana inputs retain their own tone controls.
 
-Banana skins cover the full mixer. Popups retain their original appearance. A 15-band EQ is available on buses. Banana inputs keep their own tone controls. The following fader customization, FX Host and layout instructions apply to Potato.
+### Banana layout and side panel
+
+- Click the top arrow to hide or restore the inputs. The lower arrow hides or restores the master buses and recorder. Drag either arrow up or down to reposition both. Folding leaves the audio settings unchanged.
+- With buses hidden, use A1–A3 on the right to select devices. The panel also contains Help, minimize, close, Menu, VBAN and Audio Map. **FX Host** brings the running app forward. It dims when the host is unavailable.
+- Hold **Ctrl** and right-click the header, or press **Ctrl+Shift+L**. Choose 70–100% in 5% steps, show or hide the arrows, or restore the full layout. Banana remembers its layout separately from Potato.
+- In the editor, choose **Mixer header → Collapse controls**. Set the face, outline and arrow for each button in its shown and hidden states. Set **Side panel** and **Output labels** separately. **Follow mixer background** clears the panel override.
+- For optional live plug-in lists, run FX Host Reworked with the Banana profile. In the Banana editor choose **FX Host chains**, enable the lists, choose Normal or Large, then apply the skin. Scroll a list with the wheel. Right-click to reveal the original controls.
+
+### Potato channel backgrounds
+
+Choose **Potato → Mixer parts → Mixer colors**, then click an input or bus in the preview. Choose a color or type a hex value and press Enter. **Use mixer background** resets just that channel. Separate image layers remain visible. On a Large virtual input, right-click anywhere on **Apps** for the application list.
+
+Before going back to an older build, back up your projects. R15 cannot read the detailed Banana format. Earlier builds may discard new color settings. Keep a project saved by the older editor so you can reopen and apply it after a downgrade.
 
 ## Make your first skin
 
@@ -123,8 +134,8 @@ On Potato **3.1.3.2–3.1.3.4**, updated clients can receive cassette position a
 
 | What changes | What to expect |
 | --- | --- |
-| Switching R15 between RT only and RT + Reworked | Close the mixer and editor and run Setup again. RT only removes the editor and theming components. Saved skins, artwork, EQ preferences and layout settings are preserved for later use. |
-| Moving back from Potato 3.1.3.4 to another supported Potato build | Keep R15 installed. Close the mixer before switching versions and use the R15 launcher again. Native cassette timing disappears below 3.1.3.2. |
+| Switching R20 between RT only and RT + Reworked | Close the mixer and editor and run Setup again. RT only removes the editor and theming components. Saved skins, artwork, EQ preferences and layout settings are preserved for later use. |
+| Moving back from Potato 3.1.3.4 to another supported Potato build | Keep R20 installed. Close the mixer before switching versions and use the R20 launcher again. Native cassette timing disappears below 3.1.3.2. |
 | Returning to R13 or earlier | Back up your projects first. These releases lack the shared Banana editor and scrollable FX Host lists. Open a copy in the older editor and reapply it before using that older mixer. |
 | Moving back from Reworked R12 to R11 | R11 lacks the EQ palette controls. Older editors may ignore or drop unfamiliar properties when saving. Work on a copy. |
 | Moving back to R10 or earlier | Support for Potato 3.1.3.4 arrived in R11. An older launcher may refuse the installed mixer, and newer projects may use features the old editor cannot display. |
@@ -139,10 +150,10 @@ To remove the add-on, close the mixer and editor and uninstall **VoiceMeeter RT 
 | Original EQ or original Audio Map opens | Close any running mixer. Start **VoiceMeeter Potato RT** or **VoiceMeeter Potato Reworked** and verify the exact mixer version. |
 | No editor shortcut | Rerun Setup and select **RT + Reworked**. If the editor was minimized, click its icon in the Windows notification area. |
 | Preview is blank | For Banana, show the full mixer at 100% and click **From Banana**. For Potato, let Reworked prepare the local artwork, or use **Locate artwork…** with an existing complete originals folder. |
-| Preview looks right but the mixer keeps the original colors | Choose **Apply to skin** for EQ changes, then **Use this skin**. Check that the running launcher is **VoiceMeeter Potato Reworked** from the same R15 installation. |
+| Preview looks right but the mixer keeps the original colors | Choose **Apply to skin** for EQ changes, then **Use this skin**. Check that the running launcher is **VoiceMeeter Potato Reworked** from the same R20 installation. |
 | Incompatible mixer message | Check the [version table](README.md#compatibility). A new mixer build can require a matching add-on update even if its version number looks similar. Use the normal shortcut in the meantime. |
 | The remote shows a timer but no RTA | Check the RT launcher, remote support, UDP 6983 on the local network, the selected target and whether another remote is using a different analyzer selection. |
 
-[Open an issue](https://github.com/torment78/Potato-Reworked-Skin-Studio/issues/new) with your exact mixer edition and version, R15 mode, Windows display scaling, mixer size, steps and what happened. For remote problems include the app or firmware version. Crop screenshots to the relevant area and hide any personal names, paths or network details.
+[Open an issue](https://github.com/torment78/Potato-Reworked-Skin-Studio/issues/new) with your exact mixer edition and version, R20 mode, Windows display scaling, mixer size, steps and what happened. For remote problems include the app or firmware version. Crop screenshots to the relevant area and hide any personal names, paths or network details.
 
 [Back to the download page](README.md)

@@ -2,11 +2,11 @@
 
 # Potato Reworked Skin Studio
 
-**ElkaSoft · Public R15 · Windows x64 · Preview 4**
+**ElkaSoft · Public R20 · Windows x64 · Preview 4**
 
 Use one installer for Potato and Banana. Choose **RT only** for the original mixer appearance or **RT + Reworked** for the shared skin editor. Each edition has its own Start menu shortcuts.
 
-**[Download the signed R15 installer for Windows x64 ↗](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/download/v0.7.0-preview.4-r15/Potato-Reworked-0.7.0-preview.4-public-r15-Setup.exe)** · [Release notes](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/tag/v0.7.0-preview.4-r15) · [User guide](GUIDE.md) · [Compatibility](#compatibility)
+**[Download the signed R20 installer for Windows x64 ↗](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/download/v0.7.0-preview.4-r20/Potato-Reworked-0.7.0-preview.4-public-r20-Setup.exe)** · [Release notes](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/tag/v0.7.0-preview.4-r20) · [User guide](GUIDE.md) · [Compatibility](#compatibility)
 
 [![Potato Reworked Skin Studio showing the mixer preview, blue background, mint strip faders and blue bus faders](images/skin-studio.png)](images/skin-studio.png)
 
@@ -17,17 +17,23 @@ Use one installer for Potato and Banana. Choose **RT only** for the original mix
 ## First launch
 
 1. **Install VoiceMeeter first.** Check the [supported versions](#compatibility) for [Potato](https://vb-audio.com/Voicemeeter/potato.htm) or [Banana](https://vb-audio.com/Voicemeeter/banana.htm). Save your settings and close the mixer and editor before running Setup.
-2. **Run [Public R15 Setup](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/download/v0.7.0-preview.4-r15/Potato-Reworked-0.7.0-preview.4-public-r15-Setup.exe).** Choose a mode below. You can rerun the same installer later to switch.
+2. **Run [Public R20 Setup](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/download/v0.7.0-preview.4-r20/Potato-Reworked-0.7.0-preview.4-public-r20-Setup.exe).** Choose a mode below. You can rerun the same installer later to switch.
 3. **Start the matching shortcut** from the Windows Start menu. The original VoiceMeeter shortcut still opens the original mixer.
 4. **Check the result.** Right-click **EQ** on a bus in either edition or on a Potato hardware strip to open the 15-band EQ. Click the **Windows Audio Map** button beside VBAN to open the routing graph.
 
 | Setup choice | Start menu shortcut | What you get on supported builds |
 | --- | --- | --- |
 | **RT only** | **VoiceMeeter Potato RT** or **VoiceMeeter Banana RT** | Original mixer appearance, 15-band EQ, Audio Map, real-time analyzer (RTA), post-fader meters and remote feedback |
-| **RT + Reworked** | **VoiceMeeter Banana Reworked** | Banana RT plus mixer colors and backgrounds. [Make a Banana skin](GUIDE.md#banana-skins) |
+| **RT + Reworked** | **VoiceMeeter Banana Reworked** | Banana RT plus skins, fold buttons and FX Host lists. [Make a Banana skin](GUIDE.md#banana-skins) |
 | **RT + Reworked** | **VoiceMeeter Potato Reworked** | All RT features plus saved skins, EQ colors, folding and 70–100% mixer size. Open **VoiceMeeter Reworked Editor** to design a skin. |
 
 **New to the Potato editor?** Start **VoiceMeeter Potato Reworked** and leave its main window visible for a few seconds so it can collect the graphics from your installation. Open **VoiceMeeter Reworked Editor**, try a background color, then choose **Save as…** and **Use this skin**. Applying a skin can briefly restart audio. [Walk through your first skin →](GUIDE.md#make-your-first-skin)
+
+## New in R20 · Fold the Banana mixer
+
+Use the two arrows between the inputs and buses. The top arrow hides inputs, the bottom one hides buses and the recorder. Drag either to move both. The compact side panel keeps A1–A3, Menu, FX Host, VBAN, Audio Map and the window controls within reach.
+
+[Set up the Banana layout and colors](GUIDE.md#banana-skins) or try **Mixer parts → Mixer colors** in Potato to give each input or bus its own background. Save a copy of your projects before downgrading.
 
 ## New in R15 · One editor for Potato and Banana
 
@@ -55,9 +61,9 @@ The two pictures show alternative palettes. Each skin uses one palette for both 
 
 ## Compatibility
 
-**R15** is the ElkaSoft add-on revision. Potato versions start with **3** and Banana versions start with **2**. Check both when moving between PCs or rolling back.
+**R20** is the ElkaSoft add-on revision. Potato versions start with **3** and Banana versions start with **2**. Check both when moving between PCs or rolling back.
 
-| Installed mixer | Public R15 support |
+| Installed mixer | Public R20 support |
 | --- | --- |
 | **Potato x64 3.1.3.4** | Full RT and Reworked. The most recent build tested live for this release line. |
 | **Potato x64 3.1.3.3 and 3.1.3.2** | Full RT and Reworked. Updated remotes can read cassette position and duration directly from VoiceMeeter, as on 3.1.3.4. |
@@ -66,7 +72,7 @@ The two pictures show alternative palettes. Each skin uses one palette for both 
 | **Standard and other Banana builds** | Post-fader meters through the public Remote API. The full Potato feature set is specific to Potato. |
 | **Other Potato builds** | Unverified. The launcher checks compatibility at startup. If it reports a mismatch, use the original shortcut until a matching update is available. |
 
-**Going back to an older editor?** Save a copy of your skin first. Earlier releases can miss newer settings. For example, R10 predates support for Potato 3.1.3.4, and R11 predates EQ colors. Keep the R15 editor and launcher together. [Read the rollback notes](GUIDE.md#updates-and-rollback).
+**Going back to an older editor?** Save a copy of your skin first. Earlier releases can miss newer settings. For example, R10 predates support for Potato 3.1.3.4, and R11 predates EQ colors. Keep the R20 editor and launcher together. [Read the rollback notes](GUIDE.md#updates-and-rollback).
 
 ## Get more out of Reworked
 
@@ -82,10 +88,10 @@ The two pictures show alternative palettes. Each skin uses one palette for both 
 
 ## Verify your download
 
-Download **[Potato-Reworked-0.7.0-preview.4-public-r15-Setup.exe](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/download/v0.7.0-preview.4-r15/Potato-Reworked-0.7.0-preview.4-public-r15-Setup.exe)** (50.1 MiB). In Windows, right-click the file and open **Properties → Digital Signatures → Details** to check the signature. The SHA-256 of this signed installer is
+Download **[Potato-Reworked-0.7.0-preview.4-public-r20-Setup.exe](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/download/v0.7.0-preview.4-r20/Potato-Reworked-0.7.0-preview.4-public-r20-Setup.exe)** (50.2 MiB). In Windows, right-click the file and open **Properties → Digital Signatures → Details** to check the signature. The SHA-256 of this signed installer is
 
 ```text
-6b3ea0615b95bec7316d7b6cf37ac000b61be6e8d35390e53759c20b9c893ad8
+aeee7574c7a92dee7c9361aaa061df8452863181240f75651ff3a67030a016dc
 ```
 
 The **Setup.exe** is the only installer asset. GitHub’s automatic **Source code** archives contain this guide and its images. They contain no application source or installer.
