@@ -2,11 +2,11 @@
 
 # Potato Reworked Skin Studio
 
-**ElkaSoft · Public R23 · Windows x64 · Preview 4**
+**ElkaSoft · Public R26 · Windows x64 · Preview 4**
 
 Use one installer for Potato and Banana. Choose **RT only** for the original mixer appearance or **RT + Reworked** for the shared skin editor. Each edition has its own Start menu shortcuts.
 
-**[Download the signed R23 installer for Windows x64 ↗](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/download/v0.7.0-preview.4-r23/Potato-Reworked-0.7.0-preview.4-public-r23-Setup.exe)** · [Release notes](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/tag/v0.7.0-preview.4-r23) · [User guide](GUIDE.md) · [Compatibility](#compatibility)
+**[Download the signed R26 installer for Windows x64 ↗](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/download/v0.7.0-preview.4-r26/Potato-Reworked-0.7.0-preview.4-public-r26-Setup.exe)** · [Release notes](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/tag/v0.7.0-preview.4-r26) · [User guide](GUIDE.md) · [Compatibility](#compatibility)
 
 [![Potato Reworked Skin Studio showing the mixer preview, blue background, mint strip faders and blue bus faders](images/skin-studio.png)](images/skin-studio.png)
 
@@ -17,7 +17,7 @@ Use one installer for Potato and Banana. Choose **RT only** for the original mix
 ## First launch
 
 1. **Install VoiceMeeter first.** Check the [supported versions](#compatibility) for [Potato](https://vb-audio.com/Voicemeeter/potato.htm) or [Banana](https://vb-audio.com/Voicemeeter/banana.htm). Save your settings and close the mixer and editor before running Setup.
-2. **Run [Public R23 Setup](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/download/v0.7.0-preview.4-r23/Potato-Reworked-0.7.0-preview.4-public-r23-Setup.exe).** Choose a mode below. You can rerun the same installer later to switch.
+2. **Run [Public R26 Setup](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/download/v0.7.0-preview.4-r26/Potato-Reworked-0.7.0-preview.4-public-r26-Setup.exe).** Choose a mode below. You can rerun the same installer later to switch.
 3. **Start the matching shortcut** from the Windows Start menu. The original VoiceMeeter shortcut still opens the original mixer.
 4. **Check the result.** Right-click **EQ** on a bus in either edition or on a Potato hardware strip to open the 15-band EQ. Click the **Windows Audio Map** button beside VBAN to open the routing graph.
 
@@ -28,6 +28,12 @@ Use one installer for Potato and Banana. Choose **RT only** for the original mix
 | **RT + Reworked** | **VoiceMeeter Potato Reworked** | All RT features plus saved skins, EQ colors, folding and 70–100% mixer size. Open **VoiceMeeter Reworked Editor** to design a skin. |
 
 **New to the Potato editor?** Start **VoiceMeeter Potato Reworked** and leave its main window visible for a few seconds so it can collect the graphics from your installation. Open **VoiceMeeter Reworked Editor**, try a background color, then choose **Save as…** and **Use this skin**. Applying a skin can briefly restart audio. [Walk through your first skin →](GUIDE.md#make-your-first-skin)
+
+## New in R26 · Neon lights
+
+[Light a button, label, fader or custom line](GUIDE.md#neon-lights) in Potato or Banana. Try a green halo that appears only when a route is on, or let a fader glow follow its gradient. Ctrl-click to select several controls and choose **Apply** to update the group together.
+
+Text and grid colors are independent of panel tints. On Potato, the glow above IN1–IN5 now fades into the header, including when the buses are folded.
 
 ## New in R23 · Fader gradients
 
@@ -77,9 +83,9 @@ The two pictures show alternative palettes. Each skin uses one palette for both 
 
 ## Compatibility
 
-**R23** is the ElkaSoft add-on revision. Potato versions start with **3** and Banana versions start with **2**. Check both when moving between PCs or rolling back.
+**R26** is the ElkaSoft add-on revision. Potato versions start with **3** and Banana versions start with **2**. Check both when moving between PCs or rolling back.
 
-| Installed mixer | Public R23 support |
+| Installed mixer | Public R26 support |
 | --- | --- |
 | **Potato x64 3.1.3.4** | Full RT and Reworked. The most recent build tested live for this release line. |
 | **Potato x64 3.1.3.3 and 3.1.3.2** | Full RT and Reworked. Updated remotes can read cassette position and duration directly from VoiceMeeter, as on 3.1.3.4. |
@@ -88,7 +94,7 @@ The two pictures show alternative palettes. Each skin uses one palette for both 
 | **Standard and other Banana builds** | Post-fader meters through the public Remote API. The full Potato feature set is specific to Potato. |
 | **Other Potato builds** | Unverified. The launcher checks compatibility at startup. If it reports a mismatch, use the original shortcut until a matching update is available. |
 
-**Going back to an older editor?** Save a copy of your skin first. Earlier releases can miss newer settings. For example, R10 predates support for Potato 3.1.3.4, and R11 predates EQ colors. Keep the R23 editor and launcher together. [Read the rollback notes](GUIDE.md#updates-and-rollback).
+**Going back to an older editor?** Save a copy of your skin first. Earlier releases can miss newer settings. For example, R10 predates support for Potato 3.1.3.4, and R11 predates EQ colors. Keep the R26 editor and launcher together. [Read the rollback notes](GUIDE.md#updates-and-rollback).
 
 ## Get more out of Reworked
 
@@ -104,10 +110,10 @@ The two pictures show alternative palettes. Each skin uses one palette for both 
 
 ## Verify your download
 
-Download **[Potato-Reworked-0.7.0-preview.4-public-r23-Setup.exe](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/download/v0.7.0-preview.4-r23/Potato-Reworked-0.7.0-preview.4-public-r23-Setup.exe)** (50.2 MiB). In Windows, right-click the file and open **Properties → Digital Signatures → Details** to check the signature. The SHA-256 of this signed installer is
+Download **[Potato-Reworked-0.7.0-preview.4-public-r26-Setup.exe](https://github.com/torment78/Potato-Reworked-Skin-Studio/releases/download/v0.7.0-preview.4-r26/Potato-Reworked-0.7.0-preview.4-public-r26-Setup.exe)** (50.3 MiB). In Windows, right-click the file and open **Properties → Digital Signatures → Details** to check the signature. The SHA-256 of this signed installer is
 
 ```text
-563ef771dc6605a9d924ab6a56ff43720d2d0954b27b5db91a92ebc9653f697c
+ea673e99d83a43f016f6b8fc90b1fdd9e3063f5b9d27aca0b375472ca75ece5b
 ```
 
 The **Setup.exe** is the only installer asset. GitHub’s automatic **Source code** archives contain this guide and its images. They contain no application source or installer.
